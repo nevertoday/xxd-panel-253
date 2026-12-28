@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 253｜Flat Theme Key: distils the theme of a photo into one highly simplified flat symbol that works like a visual key with a story — clean geometric shapes, soft outlines, layered flat colour blocks, exaggerated proportions and a light hand-drawn touch, no realistic texture or complex lighting, a single subject centred, offset, cropped or floating in generous white space, a clear, bright palette of cream, misty blue, sky blue, mint, soft yellow, peach pink and coral orange drawn from the photo, and a small modern editorial title, keyword or note. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-253 or asks for flat symbolic, editorial flat or theme-key illustration from a photo.",
-  "short_description": "扁平钥匙：把照片主题压成纯净色块的扁平符号，像一把有故事的视觉钥匙",
+  "short_description": "柔彩大圆底·几何扁平化·品牌理念墙：把照片主题压成纯净色块的扁平符号，像一把有故事的视觉钥匙",
   "zh-CN": {
-    "name": "扁平钥匙",
+    "name": "柔彩大圆底·几何扁平化·品牌理念墙",
+    "old_name": "扁平钥匙",
+    "open": "像把日常物件擦干净，剪成柔色纸片贴在米白纸上，再配几行细字。",
+    "points": [
+      {
+        "title": "一根绳牵住一大一小",
+        "text": "沙滩铁锚那张，深灰蓝的铁锚高高立在右边，远处的灰蓝小船缩在海线上，海面也不过是几道蓝白横条。一根弯绳从船头牵到锚上，一大一小把距离拉开，平平的色块就有了远近。",
+        "sample": "sample-06.png"
+      },
+      {
+        "title": "粗糙和干净分了家",
+        "text": "羊角锤那张，锤身、投影和土黄圆都带斑驳颗粒，边缘却切得利落。外围米白底很干净，留着排细字。粗质感留在色块里，细字就不会被斑点搅花。",
+        "sample": "sample-04.png"
+      }
+    ],
+    "trick": "影子别画灰的，拿东西自己的颜色兑浅：红苹果底下是一片浅粉，橙伞底下是一片淡橙。影子带着颜色，米白纸才不显脏，东西也像刚晒过太阳。画一杯抹茶，底下落一片淡绿就行。",
+    "trick_prompt": "现代扁平插画，提炼主体轮廓以纯净色块叠加，背后衬柔和几何块；原图主色重新调制为清透柔色，大片米白留白，配轻盈小字短句。",
+    "when": "拍一件日常物件的时候用：一颗水果、一把伞、一盏台灯，或者一件旧工具。",
     "tagline": "把照片的主题压成一个纯净色块的扁平符号，像一把有故事的视觉钥匙。",
     "look": "照片里的主体只留最外的轮廓、结构关系和情绪特征，概括成一个扁平插画符号：简洁的几何形、柔和的轮廓、几块叠在一起的纯净色块，比例可以夸张，带一点轻微手绘感。没有写实纹理，也没有复杂光影，性格全靠形状、比例和颜色关系。主体可以居中、偏移、裁切或悬在留白里，四周空着。颜色从照片取最有辨识度的几种，改成奶油白、雾蓝、天空蓝、薄荷绿、柔黄、桃粉、珊瑚橙这样清透明亮的色。配一个小而轻的现代编辑字体标题、关键词或注释。",
     "traits": ["扁平符号", "主题钥匙", "纯净色块", "单一主体", "留白", "编辑扁平"],

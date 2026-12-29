@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 253｜Flat Theme Key: distils the theme of a photo into one highly simplified flat symbol that works like a visual key with a story — clean geometric shapes, soft outlines, layered flat colour blocks, exaggerated proportions and a light hand-drawn touch, no realistic texture or complex lighting, a single subject centred, offset, cropped or floating in generous white space, a clear, bright palette of cream, misty blue, sky blue, mint, soft yellow, peach pink and coral orange drawn from the photo, and a small modern editorial title, keyword or note. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-253 or asks for flat symbolic, editorial flat or theme-key illustration from a photo.",
+  "skill_description": "XXD Panel 253｜Soft-Hued Big Circle · Geometric Flat Art · Brand Values Wall: distils the theme of a photo into one highly simplified flat symbol that works like a visual key with a story — clean geometric shapes, soft outlines, layered flat colour blocks, exaggerated proportions and a light hand-drawn touch, no realistic texture or complex lighting, a single subject centred, offset, cropped or floating in generous white space, a clear, bright palette of cream, misty blue, sky blue, mint, soft yellow, peach pink and coral orange drawn from the photo, and a small modern editorial title, keyword or note. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-253 or asks for flat symbolic, editorial flat or theme-key illustration from a photo. Formerly Flat Theme Key.",
   "short_description": "柔彩大圆底·几何扁平化·品牌理念墙：把照片主题压成纯净色块的扁平符号，像一把有故事的视觉钥匙",
   "zh-CN": {
     "name": "柔彩大圆底·几何扁平化·品牌理念墙",
@@ -35,7 +35,24 @@
     ]
   },
   "en": {
-    "name": "Flat Theme Key",
+    "name": "Soft-Hued Big Circle · Geometric Flat Art · Brand Values Wall",
+    "old_name": "Flat Theme Key",
+    "open": "It's like wiping everyday objects clean, cutting them into soft-coloured paper shapes and sticking them onto ivory paper, then adding a few lines of fine type.",
+    "points": [
+      {
+        "title": "One rope links big and small",
+        "text": "In the beach anchor image, a deep grey-blue anchor stands tall on the right, while a small grey-blue boat sits far away on the horizon. The sea is just a few horizontal blue and white strokes. A curved rope runs from the boat's bow to the anchor; their difference in scale makes the distance between them feel greater, giving flat colour shapes a sense of depth.",
+        "sample": "sample-06.png"
+      },
+      {
+        "title": "Roughness stays in its place",
+        "text": "In the claw hammer image, the hammer's body, its shadow and the ochre circle all have a speckled grain, but their edges are cleanly cut. The ivory space around them stays clear, with room for fine type. Keeping the rough texture inside the colour shapes stops it from muddying the small lettering.",
+        "sample": "sample-04.png"
+      }
+    ],
+    "trick": "Don't make shadows grey. Lighten a colour from the object itself: a red apple gets a pale pink shadow; an orange umbrella gets a soft orange one. Coloured shadows keep the ivory paper clean and make the objects feel sunlit. For a cup of matcha, just add a pale green shadow underneath.",
+    "trick_prompt": "Modern flat illustration, distil the subject's outline into layered, clean colour blocks, with soft geometric shapes behind; remix the original photo's main colours into clear, soft hues, with generous ivory negative space and a few short lines of light, small text.",
+    "when": "Use this when you photograph an everyday object: a piece of fruit, an umbrella, a desk lamp or an old tool.",
     "tagline": "Distils the theme of your photo into one flat symbol of clean colour, like a visual key with a story.",
     "look": "The subject keeps only its outer outline, structural relationships and emotional character, simplified into a flat illustrated symbol: clean geometric shapes, soft outlines and a few layered blocks of clean colour, with proportions free to be exaggerated and a light hand-drawn touch. There is no realistic texture and no complex lighting; its personality comes from shape, proportion and colour relationships alone. The subject can be centred, offset, cropped or floating in the white space, with emptiness around it. The most recognisable colours in the photo become clear, bright ones such as cream, misty blue, sky blue, mint, soft yellow, peach pink and coral orange. A small, light title, keyword or note is set in a modern editorial typeface.",
     "traits": ["Flat symbol", "Theme key", "Clean colour blocks", "Single subject", "White space", "Editorial flat"],
@@ -51,10 +68,27 @@
     ]
   },
   "ja": {
-    "name": "フラットな鍵",
-    "tagline": "写真のテーマを、澄んだ色面のフラットな記号にします。物語をもつ視覚の鍵のように。",
+    "name": "やわらかな色の大円・幾何学フラット・ブランド理念の壁",
+    "old_name": "フラットな鍵",
+    "open": "日用品をきれいに拭いて、やわらかな色の紙片を貼り合わせたような絵です。そこに細い文字を数行添えています。",
+    "points": [
+      {
+        "title": "1本のひもが大小をつなぐ",
+        "text": "砂浜の錨の絵では、濃いグレイッシュブルーの錨が右側に高く立ち、遠くのグレイッシュブルーの小船が水平線に見えます。海面も青と白の横線が数本あるだけです。船首から錨まで曲がったひもがつながり、大小の2つが離れて配置されているので、平らな色面でも遠近感が生まれています。",
+        "sample": "sample-06.png"
+      },
+      {
+        "title": "ざらつきは色面、余白はすっきり",
+        "text": "羊角ハンマーの絵では、ハンマーにも影にも黄土色の円にも、まだらでざらついた質感がありますが、輪郭はくっきり切り取られています。まわりの生成り色の地はすっきりしていて、細い文字を置く余白もあります。ざらついた質感を色面の中にとどめると、細い文字が斑点に邪魔されません。",
+        "sample": "sample-04.png"
+      }
+    ],
+    "trick": "影を灰色で描かず、物そのものの色を薄めて使います。赤いりんごの下には薄いピンク、オレンジ色の傘の下には淡いオレンジの影を置きます。影に色をつけると生成り色の紙がくすまず、物も日に当たったばかりのように見えます。抹茶を描くなら、下に淡い緑の影をひとつ置けば十分です。",
+    "trick_prompt": "現代的なフラットイラスト。主役の輪郭をシンプルにまとめ、澄んだ色面を重ねる。背後にやわらかな幾何学形を添える。元の写真の主な色を、透明感のあるやわらかな色に調整する。広い生成り色の余白を取り、軽やかな小さな文字で短いフレーズを添える。",
+    "when": "日用品を1つ撮ったときに使います。果物1つ、傘1本、デスクライト1台、または古い道具1つに向いています。",
+    "tagline": "写真のテーマを澄んだ色面のフラットな記号に凝縮し、物語を感じさせる視覚の鍵のように見せます。",
     "look": "写真の主役は外側の輪郭、構造の関係、感情の特徴だけを残し、一つのフラットなイラストの記号にまとめます。シンプルな幾何形、やわらかな輪郭、重なり合う数枚の澄んだ色面でできていて、比率は誇張してもよく、手描きの気配が少し残ります。写実的な質感も複雑な光と影もなく、性格は形、比率、色の関係だけで表します。主役は中央でも、ずらしても、切れても、余白に浮かんでもよく、まわりは空けたままです。写真でいちばん目を引く色を、生成り、霧のような青、空色、ミントグリーン、やわらかな黄色、ピーチピンク、コーラルオレンジといった澄んだ明るい色に変えます。モダンな編集書体で、小さく軽いタイトル、キーワード、注記を添えます。",
-    "traits": ["フラットな記号", "テーマの鍵", "澄んだ色面", "一つの主役", "余白", "編集的フラット"],
+    "traits": ["フラットな記号", "テーマを開く鍵", "澄んだ色面", "主役はひとつ", "余白", "エディトリアルなフラット表現"],
     "good": [
       "輪郭がわかりやすい一つの主役：灯台、キツネ、熱気球、アイスクリーム",
       "テーマや気分のある写真：旅、夏、お祭り、街のランドマーク",
@@ -67,10 +101,27 @@
     ]
   },
   "ko": {
-    "name": "플랫 열쇠",
-    "tagline": "사진의 주제를 맑은 색면의 플랫 기호 하나로 압축합니다. 이야기가 담긴 시각적 열쇠처럼.",
+    "name": "부드러운 큰 색 원 · 기하학 플랫 · 브랜드 이념 벽",
+    "old_name": "플랫 열쇠",
+    "open": "일상용품을 깨끗이 닦고, 부드러운 색의 종이 조각으로 오려 미색 종이 위에 붙인 뒤 가느다란 글 몇 줄을 곁들인 듯해요.",
+    "points": [
+      {
+        "title": "휘어진 줄 하나가 잇는 큰 닻과 작은 배",
+        "text": "해변의 닻 그림은 짙은 회청색 닻이 오른쪽에 높이 서 있고, 멀리 회청색 작은 배가 수평선 위에 작게 놓여 있어요. 바다는 파란색과 흰색 가로줄 몇 개로만 그렸어요. 뱃머리에서 닻까지 휘어진 줄 하나가 이어져 큰 것과 작은 것 사이의 거리를 벌리고, 평평한 색면에도 앞뒤가 생겨요.",
+        "sample": "sample-06.png"
+      },
+      {
+        "title": "거친 질감과 깔끔한 여백",
+        "text": "장도리 그림은 망치와 그림자, 황토색 원에 얼룩덜룩한 입자감이 있지만 가장자리는 또렷하게 잘려 있어요. 바깥의 미색 바탕은 깨끗하고 가는 글씨를 놓을 자리를 남겨 둬요. 거친 질감을 색면 안에 두면 가는 글씨가 얼룩에 묻히지 않아요.",
+        "sample": "sample-04.png"
+      }
+    ],
+    "trick": "그림자는 회색으로 그리지 말고, 물건 자체의 색을 연하게 섞어 써요. 빨간 사과 밑에는 연분홍 그림자, 주황 우산 밑에는 옅은 주황 그림자를 둬요. 그림자에 색이 있으면 미색 종이가 탁해 보이지 않고, 물건도 햇볕을 쬔 듯 보여요. 말차 한 잔을 그린다면 밑에 연한 초록 그림자 하나면 돼요.",
+    "trick_prompt": "현대 플랫 일러스트, 주인공의 윤곽을 추려 깨끗한 색면을 겹쳐 표현하고 뒤에 부드러운 기하학적 형태를 배치, 원본 사진의 주요 색을 맑고 부드러운 색으로 다시 조합, 넓은 미색 여백, 가볍고 작은 짧은 글귀.",
+    "when": "일상용품 하나를 찍을 때 써요. 과일 하나, 우산 하나, 스탠드 하나, 오래된 도구 하나처럼요.",
+    "tagline": "사진의 주제를 깨끗한 색면 하나의 플랫 심벌로 압축해, 이야기를 여는 시각적 열쇠처럼 보여 줘요.",
     "look": "사진 속 주인공은 바깥 윤곽과 구조적 관계, 감정의 특징만 남겨 플랫 일러스트 기호 하나로 정리됩니다. 단순한 기하 도형, 부드러운 윤곽, 겹쳐 놓은 몇 개의 맑은 색면으로 이루어지고, 비례는 과장해도 되며 가벼운 손그림 느낌이 남습니다. 사실적인 질감도 복잡한 빛과 그림자도 없이, 성격은 형태와 비례, 색의 관계만으로 드러납니다. 주인공은 가운데에 두거나 비켜 두거나 자르거나 여백에 띄워도 되고, 둘레는 비워 둡니다. 사진에서 가장 눈에 띄는 색을 크림색, 안개 낀 파랑, 하늘색, 민트, 연노랑, 복숭아 분홍, 코랄 오렌지처럼 맑고 밝은 색으로 바꿉니다. 현대 편집 서체로 작고 가벼운 제목이나 키워드, 메모를 넣습니다.",
-    "traits": ["플랫 기호", "주제 열쇠", "맑은 색면", "하나의 주인공", "여백", "편집 플랫"],
+    "traits": ["플랫 심벌", "이야기를 여는 시각적 열쇠", "맑은 색면", "단일 대상", "여백", "에디토리얼 플랫"],
     "good": [
       "윤곽이 잘 알아보이는 주인공 하나: 등대, 여우, 열기구, 아이스크림",
       "주제나 분위기가 있는 사진: 여행, 여름, 축제, 도시의 랜드마크",
@@ -83,10 +134,27 @@
     ]
   },
   "ar": {
-    "name": "المفتاح المسطّح",
-    "tagline": "يختصر موضوع صورتك في رمز مسطّح واحد من ألوان صافية، كمفتاح بصري يحمل حكاية.",
+    "name": "دائرة كبيرة بلون ناعم · تسطيح هندسي · جدار قيم العلامة",
+    "old_name": "المفتاح المسطّح",
+    "open": "كأن الأشياء اليومية نُظّفت، ثم قُصّت إلى قصاصات ورقية بألوان ناعمة ولُصقت على ورق بلون العاج، مع بضعة أسطر من الكتابة الصغيرة والخفيفة.",
+    "points": [
+      {
+        "title": "حبل يصل بين كبير وصغير",
+        "text": "في صورة المرساة على الشاطئ، ترتفع المرساة بلون أزرق رمادي داكن على الجانب الأيمن، ويبدو القارب الصغير الأزرق الرمادي بعيداً عند خط البحر. أما سطح البحر فليس سوى بضعة خطوط أفقية زرقاء وبيضاء. يصل حبل منحنٍ من مقدمة القارب إلى المرساة؛ ويصنع اختلاف الحجم بينهما إحساساً بالمسافة حتى مع المساحات اللونية المسطّحة.",
+        "sample": "sample-06.png"
+      },
+      {
+        "title": "الخشونة والنظافة كلٌّ في جهة",
+        "text": "في صورة المطرقة ذات المخلب، تبدو على جسم المطرقة وظلها والدائرة بلون أصفر ترابي آثار حبيبية مرقّطة، لكن حوافها محددة ونظيفة. تحيط بها خلفية نظيفة بلون العاج، تُترك عليها مساحة للأسطر الرفيعة. تبقى الخشونة داخل المساحات اللونية، فلا تشوّش الكلمات الصغيرة.",
+        "sample": "sample-04.png"
+      }
+    ],
+    "trick": "لا ترسم الظل بالرمادي؛ خفّف لون الشيء نفسه: أسفل التفاحة الحمراء ظل وردي فاتح، وأسفل المظلّة البرتقالية ظل بلون برتقالي فاتح. حين يحتفظ الظل بلونه، لا تبدو الورقة العاجية متّسخة، ويبدو الشيء كأنه تعرّض للشمس للتو. ارسم كوب ماتشا، واترك تحته بقعة خضراء فاتحة.",
+    "trick_prompt": "رسوم مسطحة عصرية، اختزال محيط العنصر الرئيسي وتراكب مساحات لونية صافية، مع أشكال هندسية ناعمة خلفه؛ إعادة ضبط الألوان الأساسية في الصورة الأصلية إلى ألوان ناعمة شفافة، ومساحة واسعة بلون العاج تُترك فارغة، مع عبارة قصيرة مكتوبة بخط صغير وخفيف.",
+    "when": "يناسب هذا الأسلوب تصوير غرض يومي: ثمرة، أو مظلّة، أو مصباح مكتب، أو أداة قديمة.",
+    "tagline": "يحوّل موضوع الصورة إلى رمز مسطّح من لون صافٍ، كمفتاح بصري يحمل حكاية.",
     "look": "لا يحتفظ العنصر إلا بخطه الخارجي وعلاقاته البنيوية وطابعه العاطفي، ويُبسَّط إلى رمز مرسوم مسطّح: أشكال هندسية نظيفة وحدود ناعمة وبضع كتل لونية صافية متراكبة، مع حرية في المبالغة بالنِّسب ولمسة يد خفيفة. لا ملمس واقعياً ولا إضاءة معقّدة؛ فطبعه يأتي من الشكل والنسبة وعلاقات الألوان وحدها. قد يقع العنصر في الوسط أو مُزاحاً أو مقتطعاً أو معلّقاً في الفراغ، وحوله مساحة خالية. تتحول أوضح ألوان الصورة إلى ألوان صافية مشرقة مثل الكريمي والأزرق الضبابي وأزرق السماء والنعناعي والأصفر الناعم والوردي الخوخي والبرتقالي المرجاني. ويُكتب عنوان أو كلمة مفتاحية أو ملاحظة صغيرة خفيفة بخط تحريري حديث.",
-    "traits": ["رمز مسطّح", "مفتاح الموضوع", "كتل لونية صافية", "عنصر واحد", "فراغ أبيض", "تصميم تحريري مسطّح"],
+    "traits": ["رمز مسطّح", "مفتاح الموضوع", "مساحة لونية صافية", "عنصر واحد", "مساحة فارغة", "أسلوب تحريري مسطّح"],
     "good": [
       "عنصر واحد بحدود يسهل تمييزها: منارة، ثعلب، منطاد، مثلّجات",
       "صور لها موضوع أو مزاج: سفر، صيف، مهرجان، معلم من معالم مدينة",

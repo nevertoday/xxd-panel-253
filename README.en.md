@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 253｜Flat Theme Key
+# XXD Panel 253｜Soft-Hued Big Circle · Geometric Flat Art · Brand Values Wall
 
 **Distils the theme of your photo into one flat symbol of clean colour, like a visual key with a story.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+It's like wiping everyday objects clean, cutting them into soft-coloured paper shapes and sticking them onto ivory paper, then adding a few lines of fine type.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-06.png" alt="One rope links big and small"><br><strong>One rope links big and small</strong><br>In the beach anchor image, a deep grey-blue anchor stands tall on the right, while a small grey-blue boat sits far away on the horizon. The sea is just a few horizontal blue and white strokes. A curved rope runs from the boat's bow to the anchor; their difference in scale makes the distance between them feel greater, giving flat colour shapes a sense of depth.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-04.png" alt="Roughness stays in its place"><br><strong>Roughness stays in its place</strong><br>In the claw hammer image, the hammer's body, its shadow and the ochre circle all have a speckled grain, but their edges are cleanly cut. The ivory space around them stays clear, with room for fine type. Keeping the rough texture inside the colour shapes stops it from muddying the small lettering.</td>
+  </tr>
+</table>
+
+**Steal this trick:** Don't make shadows grey. Lighten a colour from the object itself: a red apple gets a pale pink shadow; an orange umbrella gets a soft orange one. Coloured shadows keep the ivory paper clean and make the objects feel sunlit. For a cup of matcha, just add a pale green shadow underneath.
+
+Copy this line:
+
+> Modern flat illustration, distil the subject's outline into layered, clean colour blocks, with soft geometric shapes behind; remix the original photo's main colours into clear, soft hues, with generous ivory negative space and a few short lines of light, small text.
+
+**When to use it:** Use this when you photograph an everyday object: a piece of fruit, an umbrella, a desk lamp or an old tool.
+
+**Formerly:** Flat Theme Key<br>**Keywords:** Flat symbol · Theme key · Clean colour blocks · Single subject · White space · Editorial flat
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 253 prompt.
 
-- **What it looks like:** The subject keeps only its outer outline, structural relationships and emotional character, simplified into a flat illustrated symbol: clean geometric shapes, soft outlines and a few layered blocks of clean colour, with proportions free to be exaggerated and a light hand-drawn touch. There is no realistic texture and no complex lighting; its personality comes from shape, proportion and colour relationships alone. The subject can be centred, offset, cropped or floating in the white space, with emptiness around it. The most recognisable colours in the photo become clear, bright ones such as cream, misty blue, sky blue, mint, soft yellow, peach pink and coral orange. A small, light title, keyword or note is set in a modern editorial typeface.
-- **Keywords:** Flat symbol · Theme key · Clean colour blocks · Single subject · White space · Editorial flat
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 
